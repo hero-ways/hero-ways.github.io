@@ -52,12 +52,12 @@
 .primary-logo {
     width: 414px;
     height: auto;
-    padding: 25px;
+    padding: 10px 70px;
 }
 
 .logo-header {
-font-weight: bold;
-font-size: 0.9rem;
+    font-weight: bold;
+    font-size: 0.9rem;
 }
 
 @media (max-width: 1040px) {
